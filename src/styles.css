@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+
+:root{font-family:"DM Sans",sans-serif;color:#172033;background:#f5f7fb;font-synthesis:none;text-rendering:optimizeLegibility}
+*{box-sizing:border-box}
+body{margin:0;min-width:320px}
+a{color:inherit;text-decoration:none}
+.topbar{background:#fff;border-bottom:1px solid #e7eaf1;position:sticky;top:0;z-index:5}
+.topbar-inner{max-width:1120px;margin:auto;padding:15px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;font:800 18px Manrope,sans-serif;color:#172554}
+.brand-mark{display:grid;place-items:center;width:32px;height:32px;border-radius:10px;background:#2563eb;color:white}
+nav{display:flex;gap:8px}
+nav a{padding:9px 14px;border-radius:9px;color:#64748b;font-weight:600;font-size:14px}
+nav a.active,nav a:hover{background:#eff4ff;color:#1d4ed8}
+main{max-width:1120px;margin:auto;padding:0 24px 54px}
+.hero{padding:54px 0 35px}
+.eyebrow{font-size:11px;letter-spacing:1.7px;font-weight:700;color:#2563eb}
+h1,h2,h3{font-family:Manrope,sans-serif}
+h1{font-size:clamp(30px,5vw,43px);letter-spacing:-1.5px;margin:10px 0}
+.hero>p:last-child{color:#64748b;margin:0;font-size:16px}
+.content-section{background:#fff;border:1px solid #e8ecf3;border-radius:18px;padding:26px;box-shadow:0 8px 30px #1e293b08}
+.section-heading{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:20px}
+h2{font-size:21px;margin:0 0 5px}
+.section-heading p{color:#8490a3;font-size:13px;margin:0}
+.count{font-size:12px;font-weight:700;color:#1d4ed8;background:#eff4ff;padding:8px 11px;border-radius:20px;white-space:nowrap}
+.search-wrap{display:flex;align-items:center;gap:10px;border:1px solid #e1e6ef;border-radius:10px;padding:0 13px;margin-bottom:22px;color:#8490a3}
+.search-wrap input{border:0;outline:0;width:100%;padding:13px 0;font:inherit;font-size:14px;color:#172033;background:transparent}
+.card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.user-card{display:flex;gap:14px;padding:18px;border:1px solid #e8ecf3;border-radius:13px;min-width:0;transition:transform .18s,box-shadow .18s}
+.user-card:hover{transform:translateY(-2px);box-shadow:0 8px 20px #1e293b0d}
+.avatar{flex:0 0 43px;height:43px;border-radius:13px;display:grid;place-items:center;background:#e9efff;color:#2854b8;font-weight:700}
+.user-main{min-width:0;flex:1}
+.user-title{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px}
+.user-title h3{font-size:15px;margin:0}
+.user-title span{font-size:11px;color:#8994a6}
+.company{font-size:12px;color:#64748b;margin:4px 0 12px}
+.user-details{display:grid;gap:6px}
+.user-details p{margin:0;font-size:12px;color:#526078;overflow-wrap:anywhere}
+.user-details span{display:inline-block;width:19px;color:#2563eb}
+.filter-label{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:600;color:#526078;margin-bottom:20px}
+select{border:1px solid #e1e6ef;border-radius:9px;background:white;padding:10px 12px;font:inherit;color:#172033;max-width:100%}
+.post-list{display:grid;gap:12px}
+.post-card{border:1px solid #e8ecf3;border-radius:13px;padding:18px 20px}
+.post-meta{display:flex;justify-content:space-between;color:#2563eb;font-size:10px;font-weight:700;letter-spacing:.8px}
+.post-meta span:last-child{color:#8792a4;letter-spacing:0}
+.post-card h3{font-size:16px;margin:12px 0 7px;text-transform:capitalize}
+.post-card p{font-size:13px;line-height:1.6;color:#64748b;margin:0}
+.status-box{text-align:center;padding:35px 15px;color:#64748b;font-size:14px}
+.status-box.loading{color:#2563eb}
+.status-box.error{color:#b42318;background:#fff7f6;border-radius:12px}
+.status-box.empty{background:#f8fafc;border-radius:12px}
+.button{border:0;border-radius:8px;background:#1d4ed8;color:#fff;padding:10px 15px;font:600 13px inherit;cursor:pointer}
+footer{text-align:center;color:#98a2b3;font-size:12px;padding:24px}
+@media(max-width:700px){.topbar-inner{padding:12px 16px}main{padding:0 16px 35px}.hero{padding:38px 0 25px}.content-section{padding:18px;border-radius:14px}.card-grid{grid-template-columns:1fr}.section-heading{align-items:flex-start}.filter-label{align-items:flex-start;flex-direction:column}select{width:100%}}
+@media(max-width:390px){.brand{font-size:15px}nav a{padding:8px;font-size:12px}.section-heading{flex-direction:column}.count{align-self:flex-start}}
