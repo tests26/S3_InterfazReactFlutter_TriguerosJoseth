@@ -1,5 +1,5 @@
 //Componente reutilizable. Tarjeta de usuario. 
-// Recibe un objeto con la información del usuario y lo muestra en pantalla.
+// Recibe un objeto con la información del usuario para mostrarlo en pantalla.
 export function UserCard({ user }) {
   const { name, username, email, phone, website, company = {} } = user;
   const initials = name.split(" ").slice(0, 2).map(part => part[0]).join("").toUpperCase();

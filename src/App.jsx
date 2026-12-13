@@ -8,6 +8,7 @@ import { UserCard } from "./components/UserCard.jsx";
 import { PostCard } from "./components/PostCard.jsx";
 import { StatusMessage } from "./components/StatusMessage.jsx";
 
+//Creación del encabezado y opciones de navegación.
 function Header() {
   return (
     <header className="topbar">
@@ -22,10 +23,11 @@ function Header() {
   );
 }
 
+// Almacena los usuarios y el estado
 function UsersPage() {
   const [users, setUsers] = useState([]);
   const [query, setQuery] = useState("");
-  const [status, setStatus] = useState("loading"); //almacena los usuarios y el estado
+  const [status, setStatus] = useState("loading"); 
   const [error, setError] = useState("");
 
   async function loadUsers() {
@@ -40,7 +42,7 @@ function UsersPage() {
       setStatus("error");
     }
   }
-  //Ejecuta la carga
+  //Ejecuta la carga de usuarios
   useEffect(() => { loadUsers(); }, []);
 
   const filteredUsers = useMemo(() => {
@@ -77,6 +79,7 @@ function UsersPage() {
   );
 }
 
+//Almacena las publicaciones y el estado
 function PostsPage() {
   const [posts, setPosts] = useState([]);
   const [status, setStatus] = useState("loading");
@@ -84,7 +87,8 @@ function PostsPage() {
   const [selectedUser, setSelectedUser] = useState("all");
   const [users, setUsers] = useState([]);
 
-  async function loadPosts() {
+  //Función asincróna para cargar las publicaciones y los usuarios
+  async function loadPosts() { 
     setStatus("loading");
     setError("");
     try {
@@ -97,7 +101,7 @@ function PostsPage() {
       setStatus("error");
     }
   }
-
+  //Ejecuta la carga de publicaciones
   useEffect(() => { loadPosts(); }, []);
 
   const visiblePosts = useMemo(
